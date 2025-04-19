@@ -1,0 +1,125 @@
+footer {
+    width: 100%;
+}
+
+.footer__container {
+    width: 100%;
+    max-width: 65%;
+    margin: 0 auto;
+    display: flex;
+    position: relative;
+}
+
+.links__container {
+    display: flex;
+    flex-direction: column;
+    margin: 0 3rem;
+}
+
+.title {
+    color: #121212;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+.link {
+    color: #494949;
+    font-size: 16px;
+    line-height: 35px;
+    text-decoration: none;
+}
+
+.contacts__container {
+    width: 303px;
+    /* height: 252px; */
+    background: #ffcc00;
+    position: absolute;
+    right: 0;
+    top: -140px;
+    padding: 80px 75px;
+}
+
+.contacts__title {
+    color: #121212;
+    font-weight: 400;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.line {
+    width: 50px;
+    height: 2px;
+    background: #121212;
+    border: none;
+}
+
+.social__container {
+    margin: 80px 0;
+}
+
+.social__link {
+    display: inline-flex;
+    border: 1px solid #ddb720;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+.social__link:hover {
+    border: 1px solid #bf9d19;
+    box-shadow: 0 11px 35px rgba(191, 157, 25, 0.22);
+    transition: border 0.2s;
+}
+
+.support__link {
+    border: 1px solid #ddb720;
+    display: flex;
+    justify-content: space-between;
+    text-decoration: none;
+    color: #131313;
+    padding: 20px;
+    border-radius: 7px;
+    font-size: 18px;
+}
+
+.support__link:hover {
+    border: 1px solid #bf9d19;
+    box-shadow: 0 11px 35px rgba(191, 157, 25, 0.22);
+    transition: border 0.2s;
+}
+
+/* SUBFOOTER */
+
+.subfooter__container {
+    padding-top: 13rem;
+    width: 100%;
+    max-width: 65%;
+    margin: 0 auto;
+    display: flex;
+    padding-bottom: 3rem;
+}
+
+.subfooter__logo {
+    width: 55px;
+    height: 48px;
+}
+
+.subfooter__wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-left: 25px;
+}
+
+.subfooter__title {
+    font-size: 18px;
+    font-weight: 500;
+    color: #121212;
+    margin-bottom: 6px;
+}
+
+.subfooter__subtitle {
+    font-size: 18px;
+    color: #121212;
+    opacity: 0.4;
+    font-weight: 500;
+}
