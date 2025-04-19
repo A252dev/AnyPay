@@ -4,6 +4,7 @@
     margin: 2rem auto;
     display: flex;
     position: relative;
+    padding: 6rem 0;
 }
 
 .info__wrapper {
@@ -36,6 +37,11 @@
     border-radius: 7px;
     font-size: 19px;
     display: inline-flex;
+}
+
+.register__button:hover {
+    background: #34322f;
+    transition: background 0.2s;
 }
 
 .info__image {
