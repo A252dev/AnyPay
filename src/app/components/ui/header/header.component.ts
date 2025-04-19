@@ -9,4 +9,13 @@ import { RouterLink } from '@angular/router';
 })
 export class HeaderComponent {
 
+  isOpen: boolean = false;
+
+  showNav: Object = ["display", "flex"];
+
+  openNav(){
+    this.isOpen = !this.isOpen;
+    this.isOpen ? console.log("open") : console.log("closed");
+  }
+
 }

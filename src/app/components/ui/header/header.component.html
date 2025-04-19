@@ -13,5 +13,19 @@
                 <a class="action__link login_button" routerLink="/login">Log in</a>
             </nav>
         </nav>
+        <div class="mobile__nav__container">
+            <nav class="mobile__nav">
+                <a class="action__link login_button mobile_login_link" routerLink="/login">Log in</a>
+                <a class="action__link register_button" routerLink="/register">Connect the market</a>
+                <a class="info__link mobile_link" routerLink="/about">About</a>
+                <a class="info__link mobile_link" routerLink="/tariffs">Tariffs</a>
+                <a class="info__link mobile_link" routerLink="/doc/sci">Documentation</a>
+                <a class="info__link mobile_link support_link" routerLink="/support">Support</a>
+            </nav>
+        </div>
+        <nav class="mobile__links__container" (click)="openNav()">
+            <hr class="line-bar" />
+            <hr class="line-bar line-short" />
+        </nav>
     </section>
 </header>
