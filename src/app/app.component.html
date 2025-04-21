@@ -1,3 +1,3 @@
-<app-header />
-<router-outlet />
-<app-footer />
+<app-header *ngIf="router != '/register' && router != '/login' && router != '/forgot-password'" />
+<router-outlet (activate)="routeCheck()" />
+<app-footer *ngIf="router != '/register' && router != '/login' && router != '/forgot-password'" />

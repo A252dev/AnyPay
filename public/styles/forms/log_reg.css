@@ -1,0 +1,105 @@
+.form__container {
+    width: 100%;
+    padding-top: 5rem;
+    background: #f6f6f6;
+    position: fixed;
+    height: 100%;
+    display: inline;
+}
+
+.logo__image {
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 2rem;
+    cursor: pointer;
+}
+
+.form__wrapper {
+    width: 100%;
+    max-width: 15%;
+    margin: 0 auto;
+    padding: 40px 50px;
+    box-shadow: 0 10px 20px rgba(20, 20, 20, 0.05);
+    background: #fff;
+}
+
+.form__block {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    border: none;
+}
+
+.form__title {
+    color: #9f9ea3;
+    font-size: 13px;
+}
+
+.form__input {
+    padding: 10px 0;
+    border: none;
+    border-bottom: 2px solid #e9e9e9;
+    font-size: 16px;
+}
+
+.form__input:focus {
+    outline: none;
+    border-bottom: 2px solid #ffcf0e;
+    transition: border-bottom 0.2s;
+}
+
+.rules__text {
+    margin-bottom: 10px;
+    font-size: 12px;
+    color: #757575;
+}
+
+.submit__button {
+    background: #ffcf0e;
+    color: #000;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 15px 25px;
+    border: none;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit__button:hover {
+    background: #f4c60e;
+    transition: background 0.2s;
+}
+
+@media (max-width: 1280px) {
+
+    .form__input {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 1120px) {
+
+    .form__input {
+        font-size: 12px;
+    }
+}
+
+/* LOGIN */
+
+.info__container {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.info__link {
+    color: #999;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.info__link:hover {
+    color: #777;
+    transition: color 0.2s;
+}

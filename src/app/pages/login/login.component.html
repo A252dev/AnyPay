@@ -1,0 +1,26 @@
+<div class="form__container">
+    <img class="logo__image" src="img/forms/logo-form.svg" alt="logo" routerLink="/" />
+    <section class="form__wrapper">
+
+        <form class="form" method="post">
+
+            <fieldset class="form__block">
+                <label class="form__title" for="email">Email</label>
+                <input class="form__input" name="email" type="text" inputmode="email" autocomplete="off"
+                    autocapitalize="off" />
+            </fieldset>
+
+            <fieldset class="form__block">
+                <label class="form__title" for="email">Password</label>
+                <input class="form__input" name="email" type="password" autocomplete="off" autocapitalize="off" />
+            </fieldset>
+
+            <button class="submit__button" type="submit">Login</button>
+
+            <div class="info__container">
+                <a class="info__link" routerLink="/register">Register</a>
+                <a class="info__link" routerLink="/forgot-password">Forgot password?</a>
+            </div>
+        </form>
+    </section>
+</div>

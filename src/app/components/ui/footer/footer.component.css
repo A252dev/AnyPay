@@ -97,6 +97,7 @@ footer {
     margin: 0 auto;
     display: flex;
     padding-bottom: 3rem;
+    justify-content: center;
 }
 
 .subfooter__logo {
@@ -122,4 +123,16 @@ footer {
     color: #121212;
     opacity: 0.4;
     font-weight: 500;
+}
+
+@media (max-width: 1600px) {
+
+    .footer__container{
+        display: flex;
+        justify-content: center;
+    }
+
+    .contacts__container {
+        display: none;
+    }
 }
