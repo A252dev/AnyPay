@@ -21,6 +21,7 @@
     padding: 40px 50px;
     box-shadow: 0 10px 20px rgba(20, 20, 20, 0.05);
     background: #fff;
+    position: relative;
 }
 
 .form__block {
@@ -117,4 +118,30 @@
 .email__text {
     color: #0b0819;
     font-weight: 700;
+}
+
+/* SUCCESS MESSAGE */
+
+.success__wrapper {
+    display: flex;
+    background-color: #f0fbf2;
+    max-width: 20%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 20px 20px;
+}
+
+.error__wrapper {
+    display: flex;
+    background-color: #fbf0f0;
+    max-width: 20%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 20px 20px;
+}
+
+.auth__text {
+    color: #000;
+    font-weight: 500;
+    margin-left: 10px;
 }
