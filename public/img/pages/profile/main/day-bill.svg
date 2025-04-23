@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="67.1px" height="53.5px" viewBox="0 0 67.1 53.5" style="enable-background:new 0 0 67.1 53.5;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;}
+	.st1{fill-rule:evenodd;clip-rule:evenodd;fill:#FFCA00;}
+</style>
+<g>
+	<g id="_2658212227392">
+		<path d="M59,20.1H3.4v18.6c0,0.8,0.3,1.5,0.8,2s1.1,0.8,1.9,0.8H37v3H6.2c-1.7,0-3.3-0.7-4.4-1.7C0.7,41.6,0,40.2,0,38.6V5.8    c0-1.6,0.7-3,1.8-4.1C2.9,0.7,4.5,0,6.2,0h50.1c1.7,0,3.3,0.7,4.3,1.8c1.1,1.1,1.7,2.6,1.7,4.1v17.9H59V20.1z M59,11.8V5.9    c0-0.8-0.3-1.6-0.8-2.1C57.8,3.3,57.1,3,56.4,3H6.2C5.5,3,4.8,3.3,4.3,3.8S3.4,5,3.4,5.8v6H59z"/>
+		<rect x="6.6" y="13.6" class="st0" width="51.4" height="5.7"/>
+		<path class="st1" d="M54,27.5c7.1,0,12.9,5.8,12.9,12.9S61.1,53.3,54,53.3s-13-5.8-13-13C41,33.2,46.8,27.4,54,27.5z M49.1,38.5    l3.3,3.5l6.5-6.9l2.5,2.4l-9.1,9.7L46.5,41C46.5,40.8,49.1,38.5,49.1,38.5z"/>
+	</g>
+</g>
+</svg>

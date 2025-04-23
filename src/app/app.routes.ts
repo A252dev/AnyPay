@@ -1,16 +1,26 @@
 import { Routes } from '@angular/router';
 import { MainPage } from './pages/main/main.component';
-import { RegisterPage } from './pages/register/register.component';
-import { LoginPage } from './pages/login/login.component';
-import { ForgotPasswordPage } from './pages/forgot-password/forgot-password.component';
-import { ConfirmEmailPage } from './pages/confirm-email/confirm-email.component';
+import { RegisterPage } from './pages/auth/register/register.component';
+import { LoginPage } from './pages/auth/login/login.component';
+import { ForgotPasswordPage } from './pages/auth/forgot-password/forgot-password.component';
+import { ConfirmEmailPage } from './pages/auth/confirm-email/confirm-email.component';
+import { ProfileMainPage } from './pages/profile/main/main.component';
+import { ProfilePayoutPage } from './pages/profile/payout/payout.component';
+import { ProfileSettingsPage } from './pages/profile/settings/settings.component';
 
 export const routes: Routes = [
 
     { path: '', component: MainPage },
+
+    // auth
     { path: 'register', component: RegisterPage },
     { path: 'email-confirm', component: ConfirmEmailPage },
     { path: 'login', component: LoginPage },
-    { path: 'forgot-password', component: ForgotPasswordPage }
+    { path: 'forgot-password', component: ForgotPasswordPage },
+
+    // profile
+    { path: 'profile/main', component: ProfileMainPage },
+    { path: 'profile/payout', component: ProfilePayoutPage },
+    { path: 'profile/settings', component: ProfileSettingsPage }
 
 ];

@@ -5,7 +5,7 @@ import { RouterLink } from '@angular/router';
   selector: 'forgot-password-page',
   imports: [RouterLink],
   templateUrl: './forgot-password.component.html',
-  styleUrl: '../../../../public/styles/forms/log_reg.css'
+  styleUrl: '../../../../../public/styles/forms/log_reg.css'
 })
 export class ForgotPasswordPage {
 

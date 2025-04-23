@@ -5,7 +5,7 @@ import { RouterLink } from '@angular/router';
   selector: 'register-page',
   imports: [RouterLink],
   templateUrl: './register.component.html',
-  styleUrl: '../../../../public/styles/forms/log_reg.css'
+  styleUrl: '../../../../../public/styles/forms/log_reg.css'
 })
 export class RegisterPage {
 

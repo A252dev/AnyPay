@@ -4,7 +4,7 @@ import { Component } from '@angular/core';
   selector: 'app-confirm-email',
   imports: [],
   templateUrl: './confirm-email.component.html',
-  styleUrl: '../../../../public/styles/forms/log_reg.css'
+  styleUrl: '../../../../../public/styles/forms/log_reg.css'
 })
 export class ConfirmEmailPage {
 

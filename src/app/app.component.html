@@ -1,3 +1,5 @@
-<app-header *ngIf="router != '/register' && router != '/login' && router != '/forgot-password' && router != '/email-confirm'" />
+<app-header
+    *ngIf="router != '/register' && router != '/login' && router != '/forgot-password' && router != '/email-confirm' && router != '/profile/main'" />
 <router-outlet (activate)="routeCheck()" />
-<app-footer *ngIf="router != '/register' && router != '/login' && router != '/forgot-password' && router != '/email-confirm'" />
+<app-footer
+    *ngIf="router != '/register' && router != '/login' && router != '/forgot-password' && router != '/email-confirm' && router != '/profile/main'" />
