@@ -72,10 +72,15 @@
     transition: background 0.2s;
 }
 
-@media (max-width: 1280px) {
+@media (max-width: 1472px) {
 
     .form__input {
         font-size: 14px;
+    }
+
+    .form__wrapper {
+        display: flex;
+        justify-content: center;
     }
 }
 
