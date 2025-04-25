@@ -105,6 +105,24 @@
     transition: color 0.2s;
 }
 
+/* FOR LOGIN CONFIRM PAGE */
+
+.info__default {
+    color: #999;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.send__new__link {
+    color: #286fab;
+    cursor: pointer;
+}
+
+.send__new__link:hover {
+    color: #23527c;
+    transition: color 0.2s;
+}
+
 /* EMAIL CONFIRM */
 
 .confirm__text {

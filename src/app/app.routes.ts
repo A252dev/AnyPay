@@ -7,6 +7,7 @@ import { ConfirmEmailPage } from './pages/auth/confirm-email/confirm-email.compo
 import { ProfileMainPage } from './pages/profile/main/main.component';
 import { ProfilePayoutPage } from './pages/profile/payout/payout.component';
 import { ProfileSettingsPage } from './pages/profile/settings/settings.component';
+import { LoginConfirmPage } from './pages/auth/login-confirm/login-confirm.component';
 
 export const routes: Routes = [
 
@@ -17,6 +18,7 @@ export const routes: Routes = [
     { path: 'email-confirm', component: ConfirmEmailPage },
     { path: 'login', component: LoginPage },
     { path: 'forgot-password', component: ForgotPasswordPage },
+    { path: 'login-confirm', component: LoginConfirmPage },
 
     // profile
     { path: 'profile/main', component: ProfileMainPage },
