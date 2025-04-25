@@ -8,6 +8,7 @@ import { ProfileMainPage } from './pages/profile/main/main.component';
 import { ProfilePayoutPage } from './pages/profile/payout/payout.component';
 import { ProfileSettingsPage } from './pages/profile/settings/settings.component';
 import { LoginConfirmPage } from './pages/auth/login-confirm/login-confirm.component';
+import { NotFoundPage } from './pages/not-found/not-found.component';
 
 export const routes: Routes = [
 
@@ -23,6 +24,9 @@ export const routes: Routes = [
     // profile
     { path: 'profile/main', component: ProfileMainPage },
     { path: 'profile/payout', component: ProfilePayoutPage },
-    { path: 'profile/settings', component: ProfileSettingsPage }
+    { path: 'profile/settings', component: ProfileSettingsPage },
+
+    // page is not found
+    { path: '**', component: NotFoundPage }
 
 ];
