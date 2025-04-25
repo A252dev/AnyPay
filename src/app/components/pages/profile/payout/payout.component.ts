@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
 
 @Component({
-  selector: 'profile-payout-page',
+  selector: 'payout-component',
   imports: [],
   templateUrl: './payout.component.html',
   styleUrl: './payout.component.css'
 })
-export class ProfilePayoutPage {
+export class PayoutComponent {
 
 }

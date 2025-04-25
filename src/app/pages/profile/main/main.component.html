@@ -4,13 +4,13 @@
         <img class="logo__image" routerLink="/profile/main" src="img/header/logo-panel.svg" alt="logo" />
 
         <div class="links__container">
-            <a class="link active">
+            <a class="link active" routerLink="/profile/main">
                 <img class="link__image" src="img/pages/profile/icons/sidebar-projects.svg" alt="projects" />
             </a>
-            <a class="link">
+            <a class="link" routerLink="/profile/payout">
                 <img class="link__image" src="img/pages/profile/icons/sidebar-payout.svg" alt="payout" />
             </a>
-            <a class="link">
+            <a class="link" routerLink="/profile/settings">
                 <img class="link__image" src="img/pages/profile/icons/sidebar-cabinet.svg" alt="cabinet" />
             </a>
         </div>
@@ -20,88 +20,37 @@
         </div>
     </nav>
 
-    <section class="project__container">
-        <h3 class="panel__title">Control panel</h3>
-        <div class="info__container">
-            <div class="chart"></div>
+    <nav class="user__info__container">
+        <span class="user__balance">Balance: <b>0 $</b></span>
+        <img class="notification__image" (click)="toggleNotifications()"
+            src="img/pages/profile/header/header-notification.svg" alt="picture" />
 
-            <div class="stats__container">
+        <!-- notifications menu -->
+        <section [class]="this.defaultNotificationsClass">
+            <h5 class="notifications__title">Notifications</h5>
+            <span class="no__notifications">You don't have any new notifications</span>
+        </section>
 
-                <div class="stats__block">
-                    <img class="profit__image" src="img/pages/profile/main/day-profit.svg" alt="picture" />
-                    <h5 class="stats__title">Income for today</h5>
-                    <p class="stats__info">0 $</p>
-                </div>
+        <div class="user">r</div>
 
-                <div class="stats__block">
-                    <img class="day__image" src="img/pages/profile/main/day-bill.svg" alt="picture" />
-                    <h5 class="stats__title">Bills paid</h5>
-                    <p class="stats__info">0</p>
-                </div>
+        <!-- nav menu -->
+        <nav class="user__navbar" (click)="toggleMenu()">
+            <hr [class]="this.defaultMenuUpClass" />
+            <hr [class]="this.defaultMenuDownClass" />
+        </nav>
 
-                <div class="stats__block">
-                    <img class="check__image" src="img/pages/profile/main/day-check.svg" alt="picture" />
-                    <h5 class="stats__title">Average check</h5>
-                    <p class="stats__info">0 $</p>
-                </div>
+        <section [class]="this.defaultMenuNavClass">
+            <a class="menu__link" routerLink="/profile/settings">Personal cabinet</a>
+            <a class="menu__link" routerLink="/profile/settings/security">Security</a>
+            <a class="menu__link" routerLink="/profile/support">Help</a>
+            <a class="menu__link red" routerLink="/">Exit</a>
+        </section>
 
-            </div>
+    </nav>
 
-            <div class="project__header">
-                <h5 class="project__title">Projects</h5>
-                <a class="add__project__link">Add a new one</a>
-            </div>
+    <profile-main-component *ngIf="router == '/profile/main'" />
+    <payout-component *ngIf="router == '/profile/payout'" />
+    <settings-component *ngIf="router == '/profile/settings'" />
 
-            <div class="project__list__container">
-                <div class="no__projects">
-                    <img class="no__data__image" src="img/pages/profile/main/no-data.svg" alt="picture" />
-                    <span class="no__data__title">No projects added</span>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="history__container">
-
-        <div class="user__info__container">
-            <span class="user__balance">Balance: <b>0 $</b></span>
-            <img class="notification__image" (click)="toggleNotifications()"
-                src="img/pages/profile/header/header-notification.svg" alt="picture" />
-
-            <!-- notifications menu -->
-            <section [class]="this.defaultNotificationsClass">
-                <h5 class="notifications__title">Notifications</h5>
-                <span class="no__notifications">You don't have any new notifications</span>
-            </section>
-
-            <div class="user">r</div>
-
-            <!-- nav menu -->
-            <nav class="user__navbar" (click)="toggleMenu()">
-                <hr [class]="this.defaultMenuUpClass" />
-                <hr [class]="this.defaultMenuDownClass" />
-            </nav>
-
-            <section [class]="this.defaultMenuNavClass">
-                <a class="menu__link" routerLink="/profile/settings">Personal cabinet</a>
-                <a class="menu__link" routerLink="/profile/settings/security">Security</a>
-                <a class="menu__link" routerLink="/profile/support">Help</a>
-                <a class="menu__link red" routerLink="/">Exit</a>
-            </section>
-
-        </div>
-
-        <div class="transaction__header">
-            <h5 class="project__title">Latest operations</h5>
-            <img class="transaction__image" src="img/pages/profile/header/transaction-reload.svg" alt="picture" />
-
-        </div>
-
-        <div class="transaction__list__container">
-            <div class="no__projects">
-                <img class="no__data__image" src="img/pages/profile/main/no-data.svg" alt="picture" />
-                <span class="no__data__title">The list of operations is empty</span>
-            </div>
-        </div>
-
-    </section>
+    
 </div>

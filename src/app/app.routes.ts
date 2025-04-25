@@ -5,10 +5,10 @@ import { LoginPage } from './pages/auth/login/login.component';
 import { ForgotPasswordPage } from './pages/auth/forgot-password/forgot-password.component';
 import { ConfirmEmailPage } from './pages/auth/confirm-email/confirm-email.component';
 import { ProfileMainPage } from './pages/profile/main/main.component';
-import { ProfilePayoutPage } from './pages/profile/payout/payout.component';
-import { ProfileSettingsPage } from './pages/profile/settings/settings.component';
 import { LoginConfirmPage } from './pages/auth/login-confirm/login-confirm.component';
 import { NotFoundPage } from './pages/not-found/not-found.component';
+import { PayoutComponent } from './components/pages/profile/payout/payout.component';
+import { SettingsComponent } from './components/pages/profile/settings/settings.component';
 
 export const routes: Routes = [
 
@@ -23,8 +23,8 @@ export const routes: Routes = [
 
     // profile
     { path: 'profile/main', component: ProfileMainPage },
-    { path: 'profile/payout', component: ProfilePayoutPage },
-    { path: 'profile/settings', component: ProfileSettingsPage },
+    { path: 'profile/payout', component: ProfileMainPage },
+    { path: 'profile/settings', component: ProfileMainPage },
 
     // page is not found
     { path: '**', component: NotFoundPage }

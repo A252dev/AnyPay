@@ -1,13 +1,27 @@
 import { Component, OnInit } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
+import { ProfileMainComponent } from '../../../components/pages/profile/main/main.component';
+import { NgIf } from '@angular/common';
+import { PayoutComponent } from "../../../components/pages/profile/payout/payout.component";
+import { SettingsComponent } from "../../../components/pages/profile/settings/settings.component";
 
 @Component({
   selector: 'profile-main-page',
-  imports: [RouterLink],
+  imports: [NgIf, RouterLink, ProfileMainComponent, PayoutComponent, SettingsComponent],
   templateUrl: './main.component.html',
   styleUrl: './main.component.css'
 })
-export class ProfileMainPage {
+export class ProfileMainPage implements OnInit {
+
+  router: string = "";
+
+  constructor(private _router: Router){
+  }
+  ngOnInit(): void {
+    console.log('updated');
+    this.router = this._router.routerState.snapshot.url.toString();
+  }
+
 
   menuIsOpen: boolean = false;
   notificationsIsOpen: boolean = false;
