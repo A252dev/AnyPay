@@ -64,7 +64,15 @@
 
         <div class="user__info__container">
             <span class="user__balance">Balance: <b>0 $</b></span>
-            <img class="notification__image" src="img/pages/profile/header/header-notification.svg" alt="picture" />
+            <img class="notification__image" (click)="toggleNotifications()"
+                src="img/pages/profile/header/header-notification.svg" alt="picture" />
+
+            <!-- notifications menu -->
+            <section [class]="this.defaultNotificationsClass">
+                <h5 class="notifications__title">Notifications</h5>
+                <span class="no__notifications">You don't have any new notifications</span>
+            </section>
+
             <div class="user">r</div>
 
             <!-- nav menu -->

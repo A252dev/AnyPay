@@ -318,6 +318,36 @@
     transition: -webkit-transform 0.2s;
 }
 
+/* NOTIFICATIONS */
+
+.notifications__wrapper {
+    position: absolute;
+    top: 3.5rem;
+    right: 4rem;
+    width: 240px;
+    padding: 10px 25px;
+    box-shadow: 0 10px 32px rgba(109, 109, 109, 0.16);
+    border-radius: 7px;
+    display: none;
+}
+
+.notifications__wrapper.open {
+    display: block;
+}
+
+.notifications__title {
+    color: #3c3c3c;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.no__notifications {
+    margin-top: 10px;
+    color: #818181;
+    font-size: 14px;
+    font-weight: 400;
+}
+
 /* MENU */
 
 .menu__wrapper {
@@ -332,13 +362,6 @@
 }
 
 .menu__wrapper.open {
-    position: absolute;
-    top: 3.5rem;
-    width: 120px;
-    border-radius: 7px;
-    box-shadow: 0 10px 32px rgba(109, 109, 109, 0.16);
-    flex-direction: column;
-    padding: 10px 25px;
     display: flex;
 }
 
