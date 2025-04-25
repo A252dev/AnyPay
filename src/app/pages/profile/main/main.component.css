@@ -203,6 +203,7 @@
     align-items: center;
     justify-content: end;
     margin: 0 auto;
+    position: relative;
 }
 
 .user__balance {
@@ -260,6 +261,8 @@
     transition: opacity 0.2s;
 }
 
+/* WHEN MENU IS CLOSED */
+
 .navbar__up {
     height: 2px;
     background: #131313;
@@ -269,6 +272,7 @@
     position: absolute;
     top: 5px;
     right: 0;
+    transition: -webkit-transform 0.2s;
 }
 
 .navbar__down {
@@ -281,7 +285,84 @@
     position: absolute;
     right: 0;
     bottom: 5px;
+    transition: -webkit-transform 0.2s;
 }
+
+/* WHEN MENU IS OPEN */
+
+.navbar__up.open {
+    height: 2px;
+    background: #131313;
+    border: none;
+    border-radius: 3px;
+    width: 100%;
+    position: absolute;
+    top: 48%;
+    right: 0;
+    -webkit-transform: rotate(-45deg);
+    display: block;
+    transition: -webkit-transform 0.2s;
+}
+
+.navbar__down.open {
+    height: 2px;
+    background: #131313;
+    border: none;
+    border-radius: 3px;
+    width: 100%;
+    position: absolute;
+    right: 0;
+    bottom: 45%;
+    -webkit-transform: rotate(45deg);
+    display: block;
+    transition: -webkit-transform 0.2s;
+}
+
+/* MENU */
+
+.menu__wrapper {
+    position: absolute;
+    top: 3.5rem;
+    width: 120px;
+    border-radius: 7px;
+    box-shadow: 0 10px 32px rgba(109, 109, 109, 0.16);
+    flex-direction: column;
+    padding: 10px 25px;
+    display: none;
+}
+
+.menu__wrapper.open {
+    position: absolute;
+    top: 3.5rem;
+    width: 120px;
+    border-radius: 7px;
+    box-shadow: 0 10px 32px rgba(109, 109, 109, 0.16);
+    flex-direction: column;
+    padding: 10px 25px;
+    display: flex;
+}
+
+.menu__link {
+    color: #121212;
+    font-weight: 400;
+    font-size: 14px;
+    margin: 10px 0;
+    text-decoration: none;
+}
+
+.menu__link.red {
+    color: #df5f67;
+}
+
+.menu__link.red:hover {
+    color: #df5f67;
+}
+
+.menu__link:hover {
+    color: #ffca00;
+    transition: color 0.2s;
+}
+
 
 /* TRANSACTIONS LIST */
 

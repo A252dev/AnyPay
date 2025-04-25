@@ -66,10 +66,20 @@
             <span class="user__balance">Balance: <b>0 $</b></span>
             <img class="notification__image" src="img/pages/profile/header/header-notification.svg" alt="picture" />
             <div class="user">r</div>
-            <nav class="user__navbar">
-                <hr class="navbar__up" />
-                <hr class="navbar__down" />
+
+            <!-- nav menu -->
+            <nav class="user__navbar" (click)="toggleMenu()">
+                <hr [class]="this.defaultMenuUpClass" />
+                <hr [class]="this.defaultMenuDownClass" />
             </nav>
+
+            <section [class]="this.defaultMenuNavClass">
+                <a class="menu__link" routerLink="/profile/settings">Personal cabinet</a>
+                <a class="menu__link" routerLink="/profile/settings/security">Security</a>
+                <a class="menu__link" routerLink="/profile/support">Help</a>
+                <a class="menu__link red" routerLink="/">Exit</a>
+            </section>
+
         </div>
 
         <div class="transaction__header">
