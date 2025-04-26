@@ -1,0 +1,75 @@
+.container {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    display: flex;
+    position: absolute;
+    border: 4px solid red;
+    padding: 3.5rem 10rem;
+}
+
+.payout__container{
+    border: 1px solid blue;
+    width: 30%;
+}
+
+.payout__title{
+    font-size: 42px;
+    font-weight: 500;
+}
+
+/* WITHRAW FORM */
+
+.payout__form{
+    border: 1px solid red;
+    box-shadow: 0 6px 19px rgba(191, 191, 191, 0.12);
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form__title{
+    color: #0b0819;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.payout__method{
+    padding: 13px 15px;
+    border-radius: 5px;
+    width: 50%;
+    font-size: 16px;
+    background-color: #fafafa;
+    border-color: lightblue;
+    margin-bottom: 15px;
+}
+
+/* edit in the future */
+option{
+    border: 1px solid red;
+}
+
+.input__label{
+    border: 1px solid red;
+    position: relative;
+    display: block;
+    width: 50%;
+    span{
+        position: absolute;
+        bottom: 0;
+        right: 7px;
+        bottom: 12px;
+    }
+    margin-bottom: 15px;
+}
+
+.payout__input{
+    font-size: 16px;
+    background-color: #f6f6f6;
+    border: 1px solid #f6f6f6;
+    border-radius: 5px;
+    padding: 10px 15px;
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 30px;
+}

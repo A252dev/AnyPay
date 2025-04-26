@@ -3,7 +3,6 @@ import { Router, RouterOutlet } from '@angular/router';
 import { HeaderComponent } from "./components/ui/header/header.component";
 import { FooterComponent } from "./components/ui/footer/footer.component";
 import { NgIf } from '@angular/common';
-import { __makeTemplateObject } from 'tslib';
 
 @Component({
   selector: 'app-root',
@@ -14,7 +13,6 @@ import { __makeTemplateObject } from 'tslib';
 
 
 export class AppComponent {
-  title = 'colorpay-ng';
   router: string = "";
 
   constructor(private _router: Router) {
