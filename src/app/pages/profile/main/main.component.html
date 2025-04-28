@@ -4,13 +4,13 @@
         <img class="logo__image" routerLink="/profile/main" src="img/header/logo-panel.svg" alt="logo" />
 
         <div class="links__container">
-            <a class="link active" routerLink="/profile/main">
+            <a [class]="this.defaultSidebarMainClass" routerLink="/profile/main">
                 <img class="link__image" src="img/pages/profile/icons/sidebar-projects.svg" alt="projects" />
             </a>
-            <a class="link" routerLink="/profile/payout">
+            <a [class]="this.defaultSidebarPayoutClass" routerLink="/profile/payout">
                 <img class="link__image" src="img/pages/profile/icons/sidebar-payout.svg" alt="payout" />
             </a>
-            <a class="link" routerLink="/profile/settings">
+            <a [class]="this.defaultSidebarSettingsClass" routerLink="/profile/settings">
                 <img class="link__image" src="img/pages/profile/icons/sidebar-cabinet.svg" alt="cabinet" />
             </a>
         </div>
@@ -52,5 +52,5 @@
     <payout-component *ngIf="router == '/profile/payout'" />
     <settings-component *ngIf="router == '/profile/settings'" />
 
-    
+
 </div>
