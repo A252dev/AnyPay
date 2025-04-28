@@ -1,24 +1,120 @@
 <section class="container">
+
     <div class="payout__container">
         <h5 class="payout__title">Withdrawal</h5>
 
         <form class="payout__form">
-            <h5 class="form__title">New payment</h5>
+            <label class="title__label">
+                <h5 class="form__title">New payment</h5>
+                <img class="more__icon" src="img/pages/profile/icons/title-more.svg" alt="more" />
+            </label>
             <!-- <img class="card__image" src="img/pages/profile/icons/card.png" alt="card" /> -->
             <!-- <img class="card__image" src="img/pages/profile/icons/wm.png" alt="wm" /> -->
-            <select class="payout__method">
-                <option value="card">Bank card</option>
-                <option value="webmoney">WebMoney</option>
-            </select>
+            <label class="payout__label">
+                <select class="payout__method">
+                    <option value="card">Bank card</option>
+                    <option value="webmoney">WebMoney</option>
+                </select>
+                <span class="payout__subtitle">Payment system</span>
+            </label>
 
-            <label class="input__label">
-                <input class="payout__input" type="text" placeholder="Amount" />
-                <span>$</span>
-            </label>
-            <label class="input__label">
-                <input class="payout__input" type="text" placeholder="Receipt amount" />
-                <span>$</span>
-            </label>
+            <div class="payout__label">
+                <div class="payer__container">
+                    <div [class]="this.payerSenderClass" (click)="selectSender()">Sender</div>
+                    <div [class]="this.payerRecipientClass" (click)="selectRecipient()">Recipient</div>
+                </div>
+                <span class="payout__subtitle">Fee payer</span>
+
+            </div>
+
+
+            <div class="payout__label">
+                <label class="input__label">
+                    <input class="payout__input" type="text" placeholder="Amount" />
+                    <span>$</span>
+                </label>
+                <span class="payout__subtitle"><span>Min. amount: 100 $</span><span>Max. amount: 10 000 $</span></span>
+            </div>
+
+            <div class="payout__label">
+                <label class="input__label">
+                    <input class="payout__input" type="text" placeholder="Receipt amount" />
+                    <span>$</span>
+                </label>
+                <span class="payout__subtitle">Commission rate: 3.5%</span>
+            </div>
+
+            <div class="payout__label">
+                <input class="submit__button form__button" type="button" value="Send" />
+                <span class="payout__subtitle">Including the commission</span>
+            </div>
+
+
         </form>
     </div>
+
+    <div class="history__container">
+
+        <div class="history__title__container">
+            <h5 class="history__title">History of findings</h5>
+
+            <div class="filter__container">
+
+                <section class="history__block">
+                    <h5 class="block__title">Status</h5>
+                    <select class="block__select">
+                        <option value="all">All</option>
+                        <option value="paid">Paid</option>
+                    </select>
+                </section>
+
+                <section class="history__block">
+                    <h5 class="block__title">Period</h5>
+                    <div class="date__select">
+                        <input class="history__calendar" type="date" />
+                        <span>&minus;</span>
+                        <input class="history__calendar" type="date" />
+                    </div>
+                </section>
+
+                <section class="history__block">
+                    <h5 class="block__title">Search</h5>
+                    <input class="history__search" type="text" placeholder="..." />
+                </section>
+
+            </div>
+        </div>
+
+        <div class="history__table__container">
+            <table class="history__table">
+                <thead>
+                    <tr>
+                        <th>No. of payment</th>
+                        <th>Recipient's account</th>
+                        <th>Sum</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    <!-- if we don't have any findings -->
+                    <div class="error__container">
+                        <img class="error__image" src="img/pages/profile/main/no-data.svg" alt="error" />
+                        <p class="error__message">The disbursement list is empty</p>
+                    </div>
+
+                    <!-- <tr>
+                        <td>0</td>
+                        <td>mail2mail.com</td>
+                        <td>100 $</td>
+                        <td>1900-01-01</td>
+                        <td>completed</td>
+                    </tr> -->
+                </tbody>
+
+            </table>
+        </div>
+    </div>
+
 </section>
