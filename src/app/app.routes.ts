@@ -8,7 +8,7 @@ import { ProfileMainPage } from './pages/profile/main/main.component';
 import { LoginConfirmPage } from './pages/auth/login-confirm/login-confirm.component';
 import { NotFoundPage } from './pages/not-found/not-found.component';
 import { PayoutComponent } from './components/pages/profile/payout/payout.component';
-import { SettingsComponent } from './components/pages/profile/settings/settings.component';
+import { SettingsMainComponent } from './components/pages/profile/settings/settings-main/settings-main.component';
 
 export const routes: Routes = [
 

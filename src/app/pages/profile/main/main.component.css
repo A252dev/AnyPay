@@ -193,6 +193,7 @@
     box-shadow: 0 10px 32px rgba(109, 109, 109, 0.16);
     border-radius: 7px;
     display: none;
+    background: #fff;
 }
 
 .notifications__wrapper.open {
@@ -223,6 +224,7 @@
     flex-direction: column;
     padding: 10px 25px;
     display: none;
+    background: #fff;
 }
 
 .menu__wrapper.open {

@@ -3,11 +3,11 @@ import { Router, RouterLink } from '@angular/router';
 import { ProfileMainComponent } from '../../../components/pages/profile/main/main.component';
 import { NgIf } from '@angular/common';
 import { PayoutComponent } from "../../../components/pages/profile/payout/payout.component";
-import { SettingsComponent } from "../../../components/pages/profile/settings/settings.component";
+import { SettingsMainComponent } from "../../../components/pages/profile/settings/settings-main/settings-main.component";
 
 @Component({
   selector: 'profile-main-page',
-  imports: [NgIf, RouterLink, ProfileMainComponent, PayoutComponent, SettingsComponent],
+  imports: [NgIf, RouterLink, ProfileMainComponent, PayoutComponent, SettingsMainComponent],
   templateUrl: './main.component.html',
   styleUrl: './main.component.css'
 })
