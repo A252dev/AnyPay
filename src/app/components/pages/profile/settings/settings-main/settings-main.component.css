@@ -1,11 +1,11 @@
 .container {
-    border: 1px solid red;
     padding: 4rem 5rem 0 17rem;
     width: 100%;
     height: 100%;
-    position: absolute;
+    position: fixed;
     box-sizing: border-box;
     background: #f6f6f6;
+    overflow: scroll;
 }
 
 .section__title {
@@ -17,7 +17,6 @@
 /* SIDEBAR */
 
 .profile__sidebar {
-    border: 1px solid blue;
     display: block;
     width: 15%;
     margin-top: 20px;
@@ -29,12 +28,12 @@
 }
 
 .link__wrapper {
-    border: 1px solid red;
     padding: 15px 0;
     display: flex;
     align-items: center;
     opacity: 0.5;
     transition: opacity 0.2s;
+    cursor: pointer;
 }
 
 .link__wrapper:hover {
@@ -63,14 +62,14 @@
 /* SETTINGS CONTENT */
 
 .settings__container {
-    border: 1px solid red;
     position: relative;
     display: flex;
     justify-content: space-between;
 }
 
+/* COMPONENT */
+
 .settings__wrapper {
-    border: 1px solid blue;
     width: 81%;
     margin-top: 20px;
     display: flex;

@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, Output } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { ProfileMainComponent } from '../../../components/pages/profile/main/main.component';
 import { NgIf } from '@angular/common';

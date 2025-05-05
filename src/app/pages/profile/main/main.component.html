@@ -50,7 +50,6 @@
 
     <profile-main-component *ngIf="router == '/profile/main'" />
     <payout-component *ngIf="router == '/profile/payout'" />
-    <settings-main-component *ngIf="router == '/profile/settings'" />
-
+    <settings-main-component *ngIf="router == '/profile/settings' || router == '/profile/settings/payout' || router == '/profile/settings/security' || router == '/profile/settings/notifications' || router == '/profile/settings/api'" [router]="this.router" />
 
 </div>

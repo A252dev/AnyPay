@@ -26,6 +26,12 @@ export const routes: Routes = [
     { path: 'profile/payout', component: ProfileMainPage },
     { path: 'profile/settings', component: ProfileMainPage },
 
+    // settings
+    { path: 'profile/settings/payout', component: ProfileMainPage },
+    { path: 'profile/settings/security', component: ProfileMainPage },
+    { path: 'profile/settings/notifications', component: ProfileMainPage },
+    { path: 'profile/settings/api', component: ProfileMainPage },
+
     // page is not found
     { path: '**', component: NotFoundPage }
 

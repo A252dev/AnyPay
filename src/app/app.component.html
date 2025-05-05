@@ -1,5 +1,5 @@
 <app-header
-    *ngIf="router != '/register' && router != '/login' && router != '/forgot-password' && router != '/email-confirm' && router != '/login-confirm' && router != '/profile/main' && router != '/profile/payout' && router != '/profile/settings'" />
+    *ngIf="router != '/register' && router != '/login' && router != '/forgot-password' && router != '/email-confirm' && router != '/login-confirm' && router != '/profile/main' && router != '/profile/payout' && router != '/profile/settings' && router != '/profile/settings/payout' && router != '/profile/settings/security' && router != '/profile/settings/notifications' && router != '/profile/settings/api'" />
 <router-outlet (activate)="routeCheck()" />
 <app-footer
-    *ngIf="router != '/register' && router != '/login' && router != '/forgot-password' && router != '/email-confirm' && router != '/login-confirm' && router != '/profile/main' && router != '/profile/payout' && router != '/profile/settings'" />
+    *ngIf="router != '/register' && router != '/login' && router != '/forgot-password' && router != '/email-confirm' && router != '/login-confirm' && router != '/profile/main' && router != '/profile/payout' && router != '/profile/settings' && router != '/profile/settings/payout' && router != '/profile/settings/security' && router != '/profile/settings/notifications' && router != '/profile/settings/api'" />
