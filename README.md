@@ -1,4 +1,4 @@
-## ColorpayNg
+## ColorPayNg
 
 This front-end side of project was created like a copy of official website.
 
