@@ -61,7 +61,7 @@ footer {
 .social__link {
     display: inline-flex;
     border: 1px solid #ddb720;
-    border-radius: 50%;
+    border-radius: 25%;
     padding: 20px;
 }
 
@@ -127,7 +127,7 @@ footer {
 
 @media (max-width: 1600px) {
 
-    .footer__container{
+    .footer__container {
         display: flex;
         justify-content: center;
     }
